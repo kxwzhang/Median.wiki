@@ -5,8 +5,14 @@ Midium, a Medium clone, is an online publishing platform that allows users to pu
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, and guest/demo login (2 days)
+* Users can sign up, login, logout
+* User can use a demo login to try the site
+* users can't use certain features without logging in (commenting on stories, following, and likes)
 
 ## 3. Stories (2 days)
+* Logged in users can publish stories
+* Users can view a list of stories 
+* Logged in users can edit/delete their own stories
 
 ## 4. Commenting on stories (2 days)
 
