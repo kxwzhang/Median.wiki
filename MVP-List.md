@@ -21,5 +21,5 @@ Median, a Medium clone, is an online publishing platform that allows users to pu
 * Logged in users can follow other users
 * Users have a list of stories that are curated based on who they follow and popular stories
 ## 6. Likes (1 day)
-* Logged in users can like stories and other user's comments
+* Logged in users can like stories
 ## 7. Production README (1 day)
