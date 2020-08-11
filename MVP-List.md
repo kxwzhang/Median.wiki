@@ -15,9 +15,10 @@ Midium, a Medium clone, is an online publishing platform that allows users to pu
 * Logged in users can edit/delete their own stories
 
 ## 4. Commenting on stories (2 days)
-
+* Logged in users can comment on stories
+* Users can respond to other comments
 ## 5. Follows and feed (2 days)
-
+* Logged
 ## 6. Likes (1 day)
 
 ## 7. Production README (1 day)
