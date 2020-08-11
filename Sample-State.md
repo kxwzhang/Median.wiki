@@ -11,7 +11,7 @@
       },
       2: {
         id: 2,
-        title: "Which Keyboard Designed with Developors in Mind?",
+        title: "What Keyboard Are Designed with Developers in Mind?",
         body: "I'm sure that many developers have dreamed of owning a keyboard that can do almost anything...",
         authorId: 65,
         likerIds: [44],
