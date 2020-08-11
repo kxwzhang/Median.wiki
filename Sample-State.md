@@ -18,8 +18,8 @@
       },
       3: {
         id: 3,
-        title: "",
-        body: "bluebirds are more like fruit",
+        title: "Modern Day JavaScript Explained Like I'm Five",
+        body: "It is often better to explain weird topics in a way that even a five year old can understand...",
         authorId: 44,
         likerIds: [65],
       }
