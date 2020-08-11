@@ -65,17 +65,17 @@
     likes: {
         1: {
             id: 1, 
-            userId: 44,
+            likerId: 44,
             storyId: 2
         },
         2: {
             id: 2,
-            userId: 65,
+            likerId: 65,
             storyId: 3
         },
         3: {
             id: 3,
-            userId: 65,
+            likerId: 65,
             storyId: 1
         }
     }
