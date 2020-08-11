@@ -31,8 +31,18 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `comment  `      | string    | not null
-`commenter_id` | string    | not null, indexed, foreign key
+`commenter_id` | integer    | not null, indexed, foreign key
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
 * `commenter_id` references `users` 
 * index on `commenter_id`
+
+## **`follows`**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id `      | integer    | not null, indexed, foreign key
+`created_at` | datetime    | not null
+`updated_at` | datetime    | not null
+* `user_id` references `users` 
+* index on `user_id`
