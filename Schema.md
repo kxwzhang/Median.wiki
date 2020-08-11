@@ -13,3 +13,26 @@ column name     | data type | details
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+## **`stories`**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`title  `      | string    | not null
+`body  `      | string    | not null
+`author_id` | string    | not null, indexed, foreign key
+`created_at` | datetime    | not null
+`updated_at` | datetime    | not null
+* `author_id` references `users` 
+* index on `author_id`
+
+## **`comments`**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`comment  `      | string    | not null
+`commenter_id` | string    | not null, indexed, foreign key
+`created_at` | datetime    | not null
+`updated_at` | datetime    | not null
+* `commenter_id` references `users` 
+* index on `commenter_id`
