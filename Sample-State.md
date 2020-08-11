@@ -46,7 +46,7 @@
         },
         2: {
             id: 2, 
-            comment: "I can see why you may think that. ",
+            comment: "I can see why you may think that",
             commenterId: 44
         }
     },
