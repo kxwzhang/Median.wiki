@@ -19,4 +19,4 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `UserProfile`
    * `StoryForm`
    * `StoryIndex`
-      * 'StoryIndexItem'
+      * `StoryIndexItem`
