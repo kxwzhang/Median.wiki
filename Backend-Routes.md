@@ -17,7 +17,7 @@
 * `GET /api/stories/:id` - returns a story
 * `POST /api/stories` - create a story
 * `PATCH /api/stories/:id` - edit a story
-* `DELETE /api/stories` - delete a story
+* `DELETE /api/stories/:id` - delete a story
 
 ### **`comments`**
 * `POST /api/stories/:story_id/comments` - write a comment
