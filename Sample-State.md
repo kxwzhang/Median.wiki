@@ -42,12 +42,14 @@
         1: {
             id: 1,
             comment: "Awesome post, followed for future content",
-            commenterId: 65
+            commenterId: 65,
+            storyId: 1
         },
         2: {
             id: 2, 
             comment: "I can see why you may think that",
-            commenterId: 44
+            commenterId: 44,
+            storyId: 3
         }
     },
     follows: {
