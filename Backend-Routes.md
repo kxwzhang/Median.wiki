@@ -21,7 +21,7 @@
 
 ### **`comments`**
 * `POST /api/stories/:story_id/comments` - write a comment
-* `DELETE /api/comments/:comment_id` - delete a comment
+* `DELETE /api/comments/:id` - delete a comment
 
 ### **`follows`**
 * `POST /api/users/:user_id/follows` - follow an author
