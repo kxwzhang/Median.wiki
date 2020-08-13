@@ -19,3 +19,6 @@
 * `PATCH /api/stories/:id` - edit a story
 * `DELETE /api/stories` - delete a story
 
+### **`comments`**
+* `POST /api/stories/:story_id/comments` - write a comment
+* `DELETE /api/stories/:story_id/comments` - delete a comment
