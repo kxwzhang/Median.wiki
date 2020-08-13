@@ -32,10 +32,13 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `comment  `      | text    | not null
 `commenter_id` | integer    | not null, indexed, foreign key
+`story_id` | integer    | not null, indexed, foreign key
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
 * `commenter_id` references `users` 
+* `story_id` references `stories` 
 * index on `commenter_id`
+* index on `story_id`
 
 ## **`follows`**
 column name     | data type | details
