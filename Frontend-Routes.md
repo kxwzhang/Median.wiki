@@ -15,8 +15,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/feed`
    * `StoryIndex`
       * `StoryIndexItem`
-* `/users/:id`
+* `/users/:userId`
    * `UserProfile`
-   * `StoryForm`
    * `StoryIndex`
       * `StoryIndexItem`
+* `/stories/new`
+   * `StoryForm`
+* `/stories/:storyId`
+   * `StoryShow`
+   * `CommentForm`
+* `/stories/:storyId/edit`
+   * `StoryForm`
