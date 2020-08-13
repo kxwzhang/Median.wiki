@@ -6,4 +6,4 @@ Welcome to the Median wiki!
 * [Schema](https://github.com/kxwzhang/Median/wiki/Schema)
 * [Sample State](https://github.com/kxwzhang/Median/wiki/Sample-State)
 * [Frontend routes and components](https://www.google.com)
-* [Backend routes](https://www.google.com)
+* [Backend routes](https://github.com/kxwzhang/Median/wiki/Backend-Routes)
