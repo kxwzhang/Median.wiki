@@ -25,7 +25,7 @@
 
 ### **`follows`**
 * `POST /api/users/:user_id/follows` - follow an author
-* `DELETE /api/users/:user_id/follows` - unfollow an author
+* `DELETE /api/follows/:id` - unfollow an author
 
 ### **`likes`**
 * `POST /api/stories/:story_id/likes` - like a story
