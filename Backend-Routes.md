@@ -29,7 +29,6 @@
 
 ### **`likes`**
 * `POST /api/stories/:story_id/likes` - like a story
-* `DELETE /api/stories/:story_id/likes` - unlike a story
 * `POST /api/comments/:comment_id/likes` - like a comment
-* `DELETE /api/comments/:comment_id/likes` - unlike a comment
+* `DELETE /api/likes/:id` - unlike a story or comment
 
