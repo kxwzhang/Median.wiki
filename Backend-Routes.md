@@ -20,15 +20,14 @@
 * `DELETE /api/stories/:id` - delete a story
 
 ### **`comments`**
-* `POST /api/stories/:story_id/comments` - write a comment
+* `POST /api/comments` - write a comment
 * `DELETE /api/comments/:id` - delete a comment
 
 ### **`follows`**
-* `POST /api/users/:user_id/follows` - follow an author
+* `POST /api/follows` - follow an author
 * `DELETE /api/follows/:id` - unfollow an author
 
 ### **`likes`**
-* `POST /api/stories/:story_id/likes` - like a story
-* `POST /api/comments/:comment_id/likes` - like a comment
+* `POST /api/likes` - like a story or comment
 * `DELETE /api/likes/:id` - unlike a story or comment
 
