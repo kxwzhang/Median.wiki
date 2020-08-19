@@ -19,6 +19,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null
+`subtitle  `      | string    | not null
 `body  `      | text    | not null
 `author_id` | string    | not null, indexed, foreign key
 `created_at` | datetime    | not null
