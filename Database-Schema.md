@@ -40,6 +40,7 @@ column name     | data type | details
 * `parent_comment_id` references `comments` 
 * `commenter_id` references `users` 
 * `story_id` references `stories` 
+* index on `parent_comment_id`
 * index on `commenter_id`
 * index on `story_id`
 
