@@ -37,6 +37,7 @@ column name     | data type | details
 `story_id` | integer    | not null, indexed, foreign key
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
+* `parent_comment_id` references `comments` 
 * `commenter_id` references `users` 
 * `story_id` references `stories` 
 * index on `commenter_id`
