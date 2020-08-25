@@ -31,7 +31,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`comment  `      | text    | not null
+`body  `      | text    | not null
 `commenter_id` | integer    | not null, indexed, foreign key
 `parent_comment_id` | integer | indexed, foreign key
 `story_id` | integer    | not null, indexed, foreign key
