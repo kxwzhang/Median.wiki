@@ -44,7 +44,7 @@ column name     | data type | details
 * index on `commenter_id`
 * index on `story_id`
 
-## **`follows`**
+## **`relationships`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
