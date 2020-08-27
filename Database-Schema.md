@@ -62,11 +62,9 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `liker_id `      | integer    | not null, indexed, foreign key
-`likeable_id `      | integer    | not null, indexed, foreign key
-`likeable_type `      | string    | not null
+`story_id `      | integer    | not null, indexed, foreign key
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
 * `liker_id` references `users` 
-* `likeable_id` is a polymorphic id for `stories` and `comments`
-* `likeable_type` references `stories` or `comments`
+* `story_id` references `stories`
 * index on `[:story_id, :liker_id], unique: true`
