@@ -44,15 +44,15 @@ column name     | data type | details
 * index on `commenter_id`
 * index on `story_id`
 
-## **`relationships`**
+## **`follows`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`followed_id `      | integer    | not null, indexed, foreign key
+`followee_id `      | integer    | not null, indexed, foreign key
 `follower_id `      | integer    | not null, indexed, foreign key
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
-* `followed_id` references `users` 
+* `followee_id` references `users` 
 * `follower_id` references `users` 
 * index on `followed_id`
 * index on `follower_id`
